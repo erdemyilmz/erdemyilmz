@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I’m Erdem Yılmaz 👋</h1>
+<h1 align="center">Hey, I’m Erdem Yılmaz</h1>
 
 <p align="center">
   <strong>Computer Engineering freshman at Boğaziçi University</strong><br>
